@@ -10,7 +10,7 @@ else if (media > 5)
 console.log ("recuperação")
 else (media < 5) 
 console.log ("reprovação")
-
+console.log ("öi")
 
 
 
